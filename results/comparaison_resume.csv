@@ -1,0 +1,5 @@
+,Priorité exacte,Sous-triage (priorité trop basse),dont urgent -> annuel,Sur-triage (priorité trop haute)
+CNN seul,88.0 %,18.0,2.0,26.0
+Neuro-flou (A = 3 ans),83.9 %,11.0,1.0,48.0
+Neuro-flou (A = 10 ans),82.8 %,12.0,0.0,51.0
+Neuro-flou (A = 20 ans),62.7 %,1.0,0.0,136.0
