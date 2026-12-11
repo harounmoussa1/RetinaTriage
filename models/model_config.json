@@ -1,0 +1,29 @@
+{
+  "model_name": "efficientnet_b3",
+  "img_size": 300,
+  "num_classes": 5,
+  "class_names": [
+    "0 - Pas de RD",
+    "1 - Légère",
+    "2 - Modérée",
+    "3 - Sévère",
+    "4 - Proliférante"
+  ],
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "preprocessing": "crop_retina(tol=7) -> pad_to_square -> resize INTER_AREA -> CLAHE(clip=2.0, grid=8) sur L (LAB)",
+  "seed": 42,
+  "best_epoch": 11,
+  "val_qwk": 0.8399,
+  "test_qwk": 0.9196,
+  "test_acc": 0.8365,
+  "debug": false
+}
